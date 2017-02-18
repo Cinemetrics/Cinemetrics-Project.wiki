@@ -15,30 +15,30 @@ https://www.themoviedb.org/documentation/api
 
 **i.	ARCHITECTURE DIAGRAM: **
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Architecture.png)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Gayathri/Architecture.png)
 
 **ii.	CLASS DIAGRAM:**
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/ClassDiagram.jpg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Esha/ClassDiagram.jpg)
 
 **iii.	LOGO:**
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/LOGO.jpg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/LOGO.jpg)
 
 **iv.	LANDING PAGE:**
 
 On click of logo in android application, landing page will be loaded. UI wireframe is as below
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/landing.JPG)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Lavanya/landing.JPG)
 
 **v.      LOGIN AND REGISTRATION:**
 
 On click of Login in landing page user is redirected to Login screen. Below are the UI wireframe and sequence diagram of login and registration.
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/signin.JPG)
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/signup.JPG)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Lavanya/signin.JPG)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Lavanya/signup.JPG)
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/sequence.JPG)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Lavanya/sequence.JPG)
 
 
 **vi.	 GET STARTED:**
@@ -54,15 +54,15 @@ Search screen contains a search bar with mike option along with best movies in t
 
 Normal User Search Screen:
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/NormalUserSearchScreen.JPG)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/NormalUserSearchScreen.JPG)
 
 Registered User Search Screen:
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/RegisteredUserSearchScreen.JPG)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/RegisteredUserSearchScreen.JPG)
 
 Sequence Diagram:
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/SearchSequenceDiagram.JPG)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/SearchSequenceDiagram.JPG)
 
 **viii.	SIDE MENU**
 
@@ -70,27 +70,27 @@ Side menu for normal user and registered user are as below
 
 Normal User:
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/menu2.JPG)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/menu2.JPG)
 
 Registered User:
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/menu3.JPG)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/menu3.JPG)
 
 **ix.	 MOVIE DESCRIPTION SCREEN**
 
 Movie description screen contains the movie details like poster, movie title, release date, genre etc. YouTube trailer is available. If VR enabled trailer is available, then user can view in google cardboard. User can also share the movie description to social media with comments. Below are the UI wireframes and sequence diagram:
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Wireframe_MovieDetailsPage%26TrailerPage.jpg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Esha/Wireframe_MovieDetailsPage%26TrailerPage.jpg)
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/SequenceDiagram_MovieDetailsPage%26TrailerPage.jpg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Esha/SequenceDiagram_MovieDetailsPage%26TrailerPage.jpg)
 
 **x.	STATISTICS PAGE**
 
 On click of Movie Count on the search screen, user is redirected to statistics page. Pie chart based on genre of watched list is displayed by default and the description of the chart. User can filter the chart and alter the pie chart by selecting options like language, year etc. Below are the UI wireframes and sequence diagram.
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Movie%20Count%20(1).png)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Gayathri/Movie%20Count%20(1).png)
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/sequence_MovieCount.jpg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Gayathri/sequence_MovieCount.jpg)
 
 **xi.	WATCHED LIST, TO BE WATCHED LIST, FAVORITES LIST**
 
@@ -106,26 +106,26 @@ Details will be fetched from database on selection of these pages. User can also
 
 Below are the UI wireframes and sequence diagram.
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/RegisteredUserWatchedList.JPG)
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/RegisteredUserNotWatchedList.JPG)
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/RegisteredUserFavoriteList.JPG)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/RegisteredUserWatchedList.JPG)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/RegisteredUserNotWatchedList.JPG)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/RegisteredUserFavoriteList.JPG)
 
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/ListSequenceDiagram.JPG)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/ListSequenceDiagram.JPG)
 
 **BURNDOWN CHART: **
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/BurndownIncrement1-1.JPG.png)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/BurndownIncrement1-1.JPG.png)
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/BurndownIncrement1-2.JPG.png)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/BurndownIncrement1-2.JPG.png)
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/BurndownIncrement1-3.JPG.png)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/BurndownIncrement1-3.JPG.png)
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/BurndownIncrement2.JPG.png)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/BurndownIncrement2.JPG.png)
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/BurndownIncrement3.JPG.png)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/BurndownIncrement3.JPG.png)
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/BurndownIncrement4.JPG.png)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/BurndownIncrement4.JPG.png)
 
 
 **INCREMENT 1: **
@@ -150,19 +150,19 @@ Testing for the login and registration is performed.
 
 Below are the screenshots of the implemented code
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/LoginPage1.jpeg)
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/LoginPage2.jpeg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/LoginPage1.jpeg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/LoginPage2.jpeg)
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/LoginPage3.jpeg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/LoginPage3.jpeg)
 
 On click of SIGNIN / REGISTER:
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/OnClickofSignin.jpeg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/OnClickofSignin.jpeg)
 
 On Click of REGISTER:
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/RegistrationPage.jpeg)
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/OnSuccessOfRegistration.jpeg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/RegistrationPage.jpeg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/OnSuccessOfRegistration.jpeg)
 
 **GIT HUB **
 

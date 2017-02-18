@@ -8,19 +8,19 @@ Below are the screenshots after deployment
 
 Below are the screenshots of the implemented code
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/LoginPage1.jpeg)
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/LoginPage2.jpeg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/LoginPage1.jpeg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/LoginPage2.jpeg)
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/LoginPage3.jpeg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/LoginPage3.jpeg)
 
 On click of SIGNIN / REGISTER:
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/OnClickofSignin.jpeg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/OnClickofSignin.jpeg)
 
 On Click of REGISTER:
 
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/RegistrationPage.jpeg)
-![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/OnSuccessOfRegistration.jpeg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/RegistrationPage.jpeg)
+![](https://github.com/Cinemetrics/Cinemetrics-Project/blob/master/Documentation/Vinuthna/OnSuccessOfRegistration.jpeg)
 
 **GIT HUB **
 
